@@ -22,12 +22,12 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Y15T24",
-                "Y_GE15",
+                "15 to 24 years old",
+                "15 years old and over",
                 ""
               ]
             },
-            "title": "AGE"
+            "title": "Age"
           },
           {
             "name": "Value",
@@ -106,14 +106,14 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "NCD_CARDIO",
-                "NCD_CNCR",
-                "NCD_DIABTS",
-                "NCD_CRESPD",
+                "Non-communicable disease: Cardiovascular disease",
+                "Non-communicable disease: Cancer",
+                "Non-communicable disease: Diabetes",
+                "Non-communicable disease: Chronic respiratory disease",
                 ""
               ]
             },
-            "title": "COMPOSITE_BREAKDOWN"
+            "title": "Composite breakdown"
           },
           {
             "name": "Value",
